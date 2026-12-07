@@ -25,13 +25,13 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
+  uo[0]: "Segment a"
+  uo[1]: "Segment b"
+  uo[2]: "Segment c"
+  uo[3]: "Segment d"
+  uo[4]: "Segment e"
+  uo[5]: "Segment f"
+  uo[6]: "Segment g"
   uo[7]: ""
 
   # Bidirectional pins
